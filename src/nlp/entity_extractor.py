@@ -12,6 +12,13 @@ from typing import List, Dict, Set, Tuple, Optional
 import spacy
 from collections import Counter, defaultdict
 
+import sys
+from pathlib import Path
+
+# Add project root to path for imports
+project_root = Path(__file__).parent.parent.parent
+sys.path.append(str(project_root))
+
 from config.settings import DISH_CATEGORIES, AMBIENCE_KEYWORDS
 
 

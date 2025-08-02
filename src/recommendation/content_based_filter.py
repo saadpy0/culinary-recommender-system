@@ -374,8 +374,8 @@ class ContentBasedFilter:
 
 if __name__ == "__main__":
     # Test the content-based filter
-    from data_processing.data_collector import DataCollector
-    from nlp.pipeline import NLPPipeline
+    from src.data_processing.data_collector import DataCollector
+    from src.nlp.pipeline import NLPPipeline
     
     # Generate and process data
     collector = DataCollector()

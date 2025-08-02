@@ -15,9 +15,9 @@ from pathlib import Path
 import pickle
 import json
 
-from data_processing.data_preprocessor import DataPreprocessor
-from nlp.entity_extractor import EntityExtractor
-from nlp.sentiment_analyzer import SentimentAnalyzer
+from ..data_processing.data_preprocessor import DataPreprocessor
+from .entity_extractor import EntityExtractor
+from .sentiment_analyzer import SentimentAnalyzer
 
 
 class NLPPipeline:

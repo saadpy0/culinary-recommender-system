@@ -20,9 +20,9 @@ import pandas as pd
 project_root = Path(__file__).parent.parent.parent
 sys.path.append(str(project_root))
 
-from recommendation.content_based_filter import ContentBasedFilter
-from nlp.pipeline import NLPPipeline
-from data_processing.data_collector import DataCollector
+from ..recommendation.content_based_filter import ContentBasedFilter
+from ..nlp.pipeline import NLPPipeline
+from ..data_processing.data_collector import DataCollector
 
 
 # Pydantic models for API requests/responses
